@@ -2,8 +2,10 @@
 
 \- Computer Engineering @ McMaster University
 
-\- Systems Software Engineering Intern @ NVIDIA
+\- Incoming Member of Technical Staff (Intern) @ OpenAI
 
-\- Let's connect on [LinkedIn](https://www.linkedin.com/in/yaxpatel2004/)! 
+\- Previous Systems Software Engineering Intern @ NVIDIA
+
+\- Let's connect on [LinkedIn](https://www.linkedin.com/in/patel-yax/)! 
 
 \- Check out my website: [yaxpatel.me](https://yaxpatel.me)
