@@ -2,7 +2,7 @@
 
 \- Computer Engineering @ McMaster University
 
-\- Incoming Member of Technical Staff (Intern) @ OpenAI
+\- Previous Member of Technical Staff Intern @ OpenAI
 
 \- Previous Systems Software Engineering Intern @ NVIDIA
 
