@@ -1,11 +1,3 @@
-# Hi, I'm Yax 👋🏽
-
-\- Computer Engineering @ McMaster University
-
-\- Previous Member of Technical Staff Intern @ OpenAI
-
-\- Previous Systems Software Engineering Intern @ NVIDIA
-
-\- Let's connect on [LinkedIn](https://www.linkedin.com/in/patel-yax/)! 
-
-\- Check out my website: [yaxpatel.me](https://yaxpatel.me)
+Computer Engineering @ McMaster University\
+Prev @ OpenAI, NVIDIA\
+Interested in inference, gpu kernels, distributed systems, and cloud
